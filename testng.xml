@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/gupta/IdeaProjects/ATB13xAPIAutomationProgram">
+        <classes>
+            <class name="org.example.ex03_AllureReports.APITesting_Lab05Testcase">
+                <methods>
+                    <include name="testcase01_pincode_valid"/>
+                    <include name="testcase02_pincode_invalid"/>
+                    <include name="testcase03_pincode_invalid"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
